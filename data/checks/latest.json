@@ -1,15 +1,14 @@
 {
- "generated": "2026-11-30T06:29:16Z",
+ "generated": "2026-12-01T06:36:23Z",
  "latest": {
   "boe-autonomico|spain/castile-and-leon/acts": {
    "attempt": 1,
    "audit": {
     "examples": [
-     "BOE-A-1999-12599: 3 of 231 blocks of the page not found here; 146 of 278388 letters here not on the page as such",
-     "BOE-A-2000-13439: 0 of 14 blocks of the page not found here; 4462 of 15588 letters here not on the page as such"
+     "BOE-A-2001-14243: 3 of 142 blocks of the page not found here; 3531 of 79021 letters here not on the page as such"
     ],
-    "match_neither": 2,
-    "match_new": 5,
+    "match_neither": 1,
+    "match_new": 6,
     "match_old": 0,
     "method": "the BOE's consolidated-text page (www.boe.es/buscar/act.php?id=<id>, HTML, the text as the BOE publishes it for readers) read for norms published or read this check, and compared with the files at the tip, letters and digits: every block of the page found in the files, and at most 3% of the files' letters not on the page as such (heading blocks the XML keeps and the page no longer shows)",
     "sampled": 7,
@@ -29,23 +28,23 @@
     "repo": 196,
     "source_in_scope": 197
    },
-   "check_id": "es-boe-autonomico-20261130T061741Z",
+   "check_id": "es-boe-autonomico-20261201T062416Z",
    "commits": null,
    "corpus": "spain/castile-and-leon/acts",
    "error": null,
-   "finished": "2026-11-30T06:18:17Z",
+   "finished": "2026-12-01T06:24:53Z",
    "flags": [
     {
      "detail": "1 norms new or updated at the BOE over 7 days ago are not here in that form after this check's update",
      "flag": "publish-lag"
     },
     {
-     "detail": "2 of 7 read again by a second route disagree",
+     "detail": "1 of 7 read again by a second route disagree",
      "flag": "audit-disagrees"
     }
    ],
    "gap": 2,
-   "note": "the BOE's list of 12498 consolidated norms (8873 Estatal, 3625 Autonómico) was read once at 05:25 UTC for the 20 Spanish corpora (check es-boe-estatal-20261130T052549Z); this repository's data run to 2026-10-30; 1 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "note": "the BOE's list of 12504 consolidated norms (8877 Estatal, 3627 Autonómico) was read once at 05:29 UTC for the 20 Spanish corpora (check es-boe-estatal-20261201T052956Z); this repository's data run to 2026-10-30; 1 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "no-change",
    "published": {
     "added": [],
@@ -60,9 +59,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-11-28T23:10:02Z",
+   "snapshot": "2026-11-30T13:40:05Z",
    "source": "boe-autonomico",
-   "started": "2026-11-30T06:17:41Z",
+   "started": "2026-12-01T06:24:16Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,
