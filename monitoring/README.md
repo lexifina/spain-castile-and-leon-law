@@ -6,18 +6,19 @@
 
 Cómo supervisa global-law todos los países: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Esta página hace lo mismo solo para Castilla y León: cada vez que se lee una fuente oficial, cuándo y qué resultó (normas añadidas, modificadas y retiradas). La forma legible por máquina está en [data/checks/](../data/checks/) (JSON Lines, esquema `lexifina-check/1`), en `git log` como commits `Kind: check`, y mes a mes en [checks/](checks/).
 
-**Última comprobación:** 2026-12-15 06:17 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 25 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; sin cambios; 2 sin publicar, 0 de ellas sin motivo. Avisos: `publish-lag`.
+**Última comprobación:** 2026-12-16 06:11 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 25 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; sin cambios; 2 sin publicar, 0 de ellas sin motivo. Avisos: `publish-lag`.
 
 ## Fuentes
 
 | Fuente | Carpetas | Frecuencia | Última comprobación correcta | Último resultado | Estado |
 | --- | --- | --- | --- | --- | --- |
-| [Legislación consolidada del BOE, comunidades autónomas (datos abiertos)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | diaria | 2026-12-15 06:17 UTC | sin cambios | vigilada |
+| [Legislación consolidada del BOE, comunidades autónomas (datos abiertos)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | diaria | 2026-12-16 06:11 UTC | sin cambios | vigilada |
 
 ## Los últimos 30 días
 
 | Inicio (UTC) | Fuente | Leídas | Añadidas | Modificadas | Retiradas | Sin publicar (sin motivo) | Resultado | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-16 06:11](checks/2026-12.md#es-boe-autonomico-20261216t061112z) | boe-autonomico | 25 | 0 | 0 | 0 | 2 (0) | sin cambios `publish-lag` | — |
 | [2026-12-15 06:16](checks/2026-12.md#es-boe-autonomico-20261215t061644z) | boe-autonomico | 25 | 0 | 0 | 0 | 2 (0) | sin cambios `publish-lag` | — |
 | [2026-12-14 06:16](checks/2026-12.md#es-boe-autonomico-20261214t061618z) | boe-autonomico | 25 | 0 | 0 | 0 | 2 (0) | sin cambios `publish-lag` | — |
 | [2026-12-13 06:18](checks/2026-12.md#es-boe-autonomico-20261213t061838z) | boe-autonomico | 25 | 0 | 0 | 0 | 2 (0) | sin cambios `publish-lag` | — |
