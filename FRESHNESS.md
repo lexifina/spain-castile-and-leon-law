@@ -8,7 +8,7 @@ Cómo mide global-law lo actualizado que está cada país: [global-law FRESHNESS
 
 ### Legislación consolidada del BOE, comunidades autónomas (datos abiertos) · `spain/castile-and-leon/acts`
 
-- Última lectura de la fuente oficial con cada norma de este repositorio comprobada frente a ella: **2026-12-31 06:54 UTC**.
+- Última lectura de la fuente oficial con cada norma de este repositorio comprobada frente a ella: **2027-01-01 06:08 UTC**.
 - Normas en este repositorio: 196; al día con la fuente: 173; modificadas en la fuente después de la versión de aquí: 23; ya no están en la fuente: 0.
 - Compared with the source in this read: 1 of the 196 acts held here; the others were not compared in this read (see the check's note).
 - Sin publicar: 24 (modificada en la fuente después de la versión de aquí: 23, fuera del alcance de este repositorio: 1); sin motivo: 0.
